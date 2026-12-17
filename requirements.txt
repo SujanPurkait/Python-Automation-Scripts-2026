@@ -1,0 +1,7 @@
+# Only needed for the PDF, image, Excel, QR and memory-info scripts.
+# All other scripts use the Python standard library only.
+pypdf>=4.0
+Pillow>=10.0
+openpyxl>=3.1
+qrcode[pil]>=7.4
+psutil>=5.9

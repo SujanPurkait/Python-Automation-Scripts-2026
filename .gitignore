@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.zip
+resized/
+converted/
+compressed/
+split-pages/
+merged.pdf
+merged.csv
+qr-code.png
+.DS_Store
